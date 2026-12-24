@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>More Works — Andrew Maluavskiy</title>
+<meta name="description" content="More Works: постеры, афиши, обложки, карточки и другие работы. ODD FAUNA и LUMA — айдентика и графический дизайн.">
+<link rel="preload" href="fonts/inter-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/case.css">
+<link rel="stylesheet" href="css/more.css">
+<link rel="stylesheet" href="css/ui.css">
+</head>
+<body>
+
+<!--
+  ═══════════════════════════════════════════════════════════════════
+  MORE WORKS — КАК ЧИТАТЬ КОММЕНТАРИИ К ИЗОБРАЖЕНИЯМ
+
+  Над каждым слотом стоит комментарий одного из двух видов:
+
+  ✓ ИСХОДНИК   — файл из ваших вложений, лежит в img/more/. Менять не нужно
+                  (только если захотите положить версию лучше).
+  ⚠ СКРИНШОТ   — исходника не было, картинка вырезана из скриншота макета.
+                  ЗАМЕНИТЬ: положите файл с тем же именем в img/more/,
+                  пропорция указана в комментарии, код менять не нужно.
+
+  Слот держит пропорцию через style="--ar:ширина/высота", картинка
+  заполняет его (object-fit:cover): файл другого размера, но той же
+  пропорции встанет ровно. Если файла нет — слот остаётся на месте
+  пунктирной заглушкой с именем файла (js/vectra.js).
+
+  Насыщенность ODD FAUNA: одна переменная --odd-sat в css/more.css
+  (сейчас 1.25; 1 = без изменений). Класс .sat у слота включает фильтр.
+  ═══════════════════════════════════════════════════════════════════
+-->
+<!-- ============ HEADER ============ -->
+<header class="hdr">
+  <a class="hdr__name" href="index.html">Andrew Maluavskiy</a>
+  <div class="hdr__status mono"><i class="dot"></i>Открыт к предложениям</div>
+  <nav class="hdr__nav">
+    <a href="index.html#works">Works</a>
+    <a href="index.html#about">About</a>
+    <a class="hdr__btn" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="wrap hero hero--mw">
+  <div class="hero__text">
+    <a class="back" href="index.html#works"><span aria-hidden="true">←</span> Все проекты</a>
+    <h1 class="hero__title">MORE WORKS</h1>
+    <p class="hero__kicker">Identity, graphic &amp; posters</p>
+    <p class="hero__lead">Постеры, афиши, обложки, карточки и другие работы</p>
+    <dl class="facts mono">
+      <div><dt>Статус</dt><dd>Концептуальные проекты</dd></div>
+      <div><dt>В проекте</dt><dd>Афиши<br> Айдентика<br> Материалы для соцсетей</dd></div>
+    </dl>
+  </div>
+  <figure class="hero__media cx" style="--cw:588;--ch:720">
+<figure class="cx__i hm-back" style="left:36.73%;top:0%;width:63.27%">
+<!-- ✓ ИСХОДНИК: img/more/odd-beetle.jpg · пропорция 9:16 (бокс 372×661.5) · ODD FAUNA: сторис с жуком и надписью «ODD FAUNA» (то же изображение, что в блоке ODD FAUNA ниже) -->
+<div class="slot sat" style="--ar:372/661.5" data-slot="odd-beetle.jpg · 9:16"><img src="img/more/odd-beetle.jpg" alt="ODD FAUNA — сторис с жуком и крупной надписью"></div>
+</figure>
+<figure class="cx__i hm-front" style="left:-0.27%;top:3.36%;width:63.83%">
+<!-- ✓ ИСХОДНИК: img/more/luma-story.jpg · пропорция 9:16 (бокс 375.3×667.2) · LUMA: сториз «FORM 01 — Objects that shape light», лампа на табурете. Подпись «Анимированный пост» — если есть mp4/gif, замените <img> на <video autoplay muted loop playsinline> -->
+<div class="slot" style="--ar:375.3/667.2" data-slot="luma-story.jpg · 9:16"><img src="img/more/luma-story.jpg" alt="LUMA — сторис FORM 01, настольная лампа на деревянном табурете"></div>
+</figure>
+    <figcaption class="cap hm-cap" style="left:-.27%;top:97.2%"><span></span></figcaption>
+  </figure>
+</section>
+
+<!-- ============ ДРУГИЕ РАБОТЫ (тёмная плашка) ============ -->
+<section class="brief brief--mw">
+  <div class="wrap">
+    <h2 class="brief__h">Другие работы</h2>
+    <p>Здесь собраны проекты, которые отражают мой подход к визуальной<br> коммуникации, работе с формой и созданию целостных графических решений.</p>
+    <ul class="brief__list">
+      <li><span class="mono">01</span><b>Айдентика</b></li>
+      <li><span class="mono">02</span><b>Коммуникация</b></li>
+      <li><span class="mono">03</span><b>Графический дизайн</b></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ ODD FAUNA ============ -->
+<section class="wrap sec sec--odd" id="odd-fauna">
+  <header class="sec__head"><h2>ODD FAUNA</h2><p>Создать визуальную идентичность ювелирного бренда,<br> объединив необычные украшения, вымышленных существ и<br> графическую систему в единый узнаваемый мир. Разработать<br> выразительный образ бренда.</p></header>
+
+  <div class="cx cx--odd" style="--cw:1200;--ch:1186">
+<figure class="cx__i " style="left:0%;top:0%;width:15%">
+<!-- ✓ ИСХОДНИК: img/more/odd-poster-dark.jpg · пропорция 4:5 (бокс 180×225) · ODD FAUNA: тёмный постер с белыми «рваными» штрихами и надписью ODD FAUNA -->
+<div class="slot sat" style="--ar:180/225" data-slot="odd-poster-dark.jpg · 4:5"><img src="img/more/odd-poster-dark.jpg" alt="ODD FAUNA — тёмный постер с белыми рваными штрихами" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:17%;top:0%;width:32%">
+<!-- ✓ ИСХОДНИК: img/more/odd-beetle.jpg · пропорция 9:16 (бокс 384×682.7) · ODD FAUNA: сториз с жуком и надписью «ODD FAUNA» -->
+<div class="slot sat" style="--ar:384/682.7" data-slot="odd-beetle.jpg · 9:16"><img src="img/more/odd-beetle.jpg" alt="ODD FAUNA — сториз с жуком, рогатым существом и угрём" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:76.5%;top:0%;width:23.5%">
+<!-- ⚠ СКРИНШОТ — ЗАМЕНИТЬ: img/more/odd-banner.jpg · пропорция 282:90.2 (бокс 282×90.2) · рек. от 560×180 px · чёрный баннер: жёлтый знак + «ODD FAUNA». Сейчас здесь кроп из скриншота макета (низкое разрешение) -->
+<div class="slot sat slot--shot" style="--ar:282/90.2" data-slot="odd-banner.jpg · 282:90.2"><img src="img/more/odd-banner.jpg" alt="Баннер ODD FAUNA: жёлтый знак на чёрном фоне" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:51%;top:14.91%;width:23.5%">
+<!-- ✓ ИСХОДНИК: img/more/odd-hand.jpg · пропорция 9:16 (бокс 282×505.8) · сториз «Independent jewelry brand»: красная рука с кольцом на жёлтом фоне -->
+<div class="slot sat" style="--ar:282/505.8" data-slot="odd-hand.jpg · 9:16"><img src="img/more/odd-hand.jpg" alt="ODD FAUNA — рука с кольцом, Independent jewelry brand" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:76.5%;top:15.16%;width:23.5%">
+<!-- ✓ ИСХОДНИК: img/more/odd-eel-card.jpg · пропорция 9:16 (бокс 282×502.8) · карточка товара EEL, 24 900 ₽: серебряная подвеска, описание, материал -->
+<div class="slot sat" style="--ar:282/502.8" data-slot="odd-eel-card.jpg · 9:16"><img src="img/more/odd-eel-card.jpg" alt="ODD FAUNA — карточка кулона EEL, 24 900 ₽" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:0%;top:59.51%;width:32%">
+<!-- ✓ ИСХОДНИК: img/more/odd-horn.jpg · пропорция 4:5 (бокс 384×480) · постер HORN, Specimen № 002 -->
+<div class="slot sat" style="--ar:384/480" data-slot="odd-horn.jpg · 4:5"><img src="img/more/odd-horn.jpg" alt="ODD FAUNA — постер HORN" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:34%;top:59.51%;width:32%">
+<!-- ✓ ИСХОДНИК: img/more/odd-eel.jpg · пропорция 4:5 (бокс 384×480) · постер EEL, Specimen № 001 -->
+<div class="slot sat" style="--ar:384/480" data-slot="odd-eel.jpg · 4:5"><img src="img/more/odd-eel.jpg" alt="ODD FAUNA — постер EEL" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:68%;top:59.51%;width:32%">
+<!-- ✓ ИСХОДНИК: img/more/odd-moth.jpg · пропорция 4:5 (бокс 384×480) · постер MOTH, ODD FAUNA / 2026 -->
+<div class="slot sat" style="--ar:384/480" data-slot="odd-moth.jpg · 4:5"><img src="img/more/odd-moth.jpg" alt="ODD FAUNA — постер MOTH" loading="lazy"></div>
+</figure>
+  </div>
+</section>
+
+<!-- ============ LUMA ============ -->
+<section class="wrap sec sec--luma" id="luma">
+  <header class="sec__head"><h2>LUMA</h2><p>Разработать визуальную систему для бренда дизайнерского<br> освещения и представить коллекцию FORM 01. Сделать продукт<br> понятным и привлекательным для покупателей, одновременно<br> обеспечив удобную подачу характеристик и информации.</p></header>
+
+  <div class="cx cx--luma" style="--cw:1200;--ch:1461">
+<figure class="cx__i " style="left:16.86%;top:0%;width:32.17%">
+<!-- ✓ ИСХОДНИК: img/more/luma-story.jpg · пропорция 9:16 (бокс 386×686.4) · LUMA: сторис «FORM 01 — Objects that shape light», лампа на табурете -->
+<div class="slot" style="--ar:386/686.4" data-slot="luma-story.jpg · 9:16"><img src="img/more/luma-story.jpg" alt="LUMA — сториз FORM 01, настольная лампа на деревянном табурете" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:85%;top:0%;width:15%">
+<!-- ✓ ИСХОДНИК: img/more/luma-story-blocks.jpg · пропорция 9:16 (бокс 180×322.3) · LUMA: сториз с цветными блоками, три лампы, «Light is more than illumination» -->
+<div class="slot" style="--ar:180/322.3" data-slot="luma-story-blocks.jpg · 9:16"><img src="img/more/luma-story-blocks.jpg" alt="LUMA — сториз с тремя лампами и цветными блоками" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:51.06%;top:9.86%;width:32%">
+<!-- ✓ ИСХОДНИК: img/more/luma-sheet-ora.jpg · пропорция 384:541 (бокс 384×541) · лист А4 ORA / table lamp: характеристики, цвета Graphite / Chalk / Moss -->
+<div class="slot" style="--ar:384/541" data-slot="luma-sheet-ora.jpg · 384:541"><img src="img/more/luma-sheet-ora.jpg" alt="LUMA — технический лист настольной лампы ORA" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:0%;top:24.98%;width:15%">
+<!-- ⚠ СКРИНШОТ — ЗАМЕНИТЬ: img/more/luma-board.jpg · пропорция 9:16 (бокс 180×320) · рек. от 360×640 px · вертикальная схема-плашка: шапка LUMA, ячейки LINE / ORA / ARC с лампами. Сейчас здесь кроп из скриншота макета (низкое разрешение) -->
+<div class="slot slot--shot" style="--ar:180/320" data-slot="luma-board.jpg · 9:16"><img src="img/more/luma-board.jpg" alt="LUMA — схема линейки: LINE, ORA, ARC" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:0%;top:49.64%;width:23.5%">
+<!-- ✓ ИСХОДНИК: img/more/luma-post-form01.jpg · пропорция 4:5 (бокс 282×352.2) · пост «FORM 01 — New collection», три лампы -->
+<div class="slot" style="--ar:282/352.2" data-slot="luma-post-form01.jpg · 4:5"><img src="img/more/luma-post-form01.jpg" alt="LUMA — пост FORM 01, новая коллекция" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:25.5%;top:49.64%;width:23.5%">
+<!-- ✓ ИСХОДНИК: img/more/luma-post-three.jpg · пропорция 4:5 (бокс 282×352.2) · пост «Three forms of light»: Pendant / Table / Wall -->
+<div class="slot" style="--ar:282/352.2" data-slot="luma-post-three.jpg · 4:5"><img src="img/more/luma-post-three.jpg" alt="LUMA — пост «Three forms of light»" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:51%;top:49.64%;width:23.5%">
+<!-- ✓ ИСХОДНИК: img/more/luma-post-arc.jpg · пропорция 4:5 (бокс 282×352.2) · карточка ARC / pendant lamp, 34 900 ₽ -->
+<div class="slot" style="--ar:282/352.2" data-slot="luma-post-arc.jpg · 4:5"><img src="img/more/luma-post-arc.jpg" alt="LUMA — карточка подвесного светильника ARC" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:76.5%;top:49.64%;width:23.5%">
+<!-- ✓ ИСХОДНИК: img/more/luma-post-ora.jpg · пропорция 4:5 (бокс 282×352.2) · карточка ORA / table lamp, 24 900 ₽ -->
+<div class="slot" style="--ar:282/352.2" data-slot="luma-post-ora.jpg · 4:5"><img src="img/more/luma-post-ora.jpg" alt="LUMA — карточка настольной лампы ORA" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:0%;top:75.78%;width:23.5%">
+<!-- ✓ ИСХОДНИК: img/more/luma-post-pro.jpg · пропорция 4:5 (бокс 282×352.2) · пост «Lighting for your projects» (For professionals) -->
+<div class="slot" style="--ar:282/352.2" data-slot="luma-post-pro.jpg · 4:5"><img src="img/more/luma-post-pro.jpg" alt="LUMA — пост для профессионалов" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:25.5%;top:75.78%;width:23.5%">
+<!-- ✓ ИСХОДНИК: img/more/luma-post-line.jpg · пропорция 4:5 (бокс 282×352.2) · карточка LINE / wall lamp, 29 900 ₽ -->
+<div class="slot" style="--ar:282/352.2" data-slot="luma-post-line.jpg · 4:5"><img src="img/more/luma-post-line.jpg" alt="LUMA — карточка настенного светильника LINE" loading="lazy"></div>
+</figure>
+<figure class="cx__i " style="left:50.87%;top:77.11%;width:49.25%">
+<!-- ✓ ИСХОДНИК: img/more/luma-wide.jpg · пропорция 16:9 (бокс 591×334.3) · широкий баннер 16:9 «FORM 01 — Lighting collection, Explore collection →» -->
+<div class="slot" style="--ar:591/334.3" data-slot="luma-wide.jpg · 16:9"><img src="img/more/luma-wide.jpg" alt="LUMA — баннер FORM 01 Lighting Collection" loading="lazy"></div>
+</figure>
+  </div>
+</section>
+
+<!-- ============ NEXT ============ -->
+<div class="wrap">
+  <a class="next" href="telo-organika.html">
+    <span>Следующий проект</span>
+    <span class="next__to">ТЕЛО / ОРГАНИКА <i aria-hidden="true">→</i></span>
+  </a>
+</div>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ftr" id="contact">
+  <div class="wrap ftr__grid">
+    <div class="ftr__lead">
+      <h2 class="ftr__h">Let's work /<br> together</h2>
+      <div class="ftr__btns">
+        <a class="btn btn--light" href="https://t.me/Andrew_job_design" target="_blank" rel="noopener">Написать в Telegram</a>
+        <a class="btn btn--line" href="resume.pdf">Резюме (PDF)</a>
+      </div>
+    </div>
+    <div class="ftr__info">
+      <p class="ftr__text">Ищу позицию junior графического или digital<br> дизайнера в дизайн-команде, студии или<br> продуктовой компании.<br> Барнаул, офис, гибрид или удалённо.<br> Отвечаю в течение дня</p>
+      <ul class="ftr__rows">
+        <li><span class="mono">Email</span><a href="mailto:maluavskiyandrew@gmail.com">maluavskiyandrew@gmail.com</a></li>
+        <li><span class="mono">Telegram</span><a href="https://t.me/Andrew_job_design" target="_blank" rel="noopener">@Andrew_job_design</a></li>
+        <li><span class="mono">Behance</span><a href="https://www.behance.net/andrewmaluavs" target="_blank" rel="noopener">Andrew Maluavskiy</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ftr__rule"></div>
+
+  <div class="wrap ftr__type">
+    <div class="ftr__aa"><b>Aa</b><span class="mono">Inter / JetBrains Mono</span></div>
+    <ul class="ftr__sw">
+      <li><i style="background:#eaebef"></i><span class="mono">Concrete #EAEBEF</span></li>
+      <li><i style="background:#a9aaa5"></i><span class="mono">Stone #A9AAA5</span></li>
+      <li><i style="background:#89947f"></i><span class="mono">Moss #89947F</span></li>
+      <li><i class="is-line" style="background:#252724"></i><span class="mono">Graphite #252724</span></li>
+    </ul>
+  </div>
+
+  <div class="wrap ftr__bottom">
+    <p>© 2026 Andrew Maluavskiy<br> · Андрей Малявский</p>
+    <p>Учебные проекты: бренды,<br> организации и данные вымышлены</p>
+    <a class="lnk" href="#top" data-top>↑ Наверх</a>
+  </div>
+</footer>
+
+<script src="js/case.js"></script>
+<script src="js/vectra.js"></script>
+</body>
+</html>

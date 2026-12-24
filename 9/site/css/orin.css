@@ -1,0 +1,99 @@
+/* ===== ORIN — кейс на тёмной теме. Грузится после case.css ===== */
+body.theme-dark{background:#18191d;color:#eaebef;overflow-x:clip}
+.theme-dark .hdr{background:var(--concrete);color:var(--graphite)}
+.theme-dark main{overflow-x:clip}
+figure{margin:0}
+
+/* место под изображение: бокс держит пропорцию --ar, картинка заполняет его (cover) */
+.slot{position:relative;display:block;aspect-ratio:var(--ar);overflow:hidden;background:#1f2025}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+
+/* hero */
+.theme-dark .hero__title{color:#eaebef}
+.theme-dark .hero__kicker{color:#5e5f64}
+.theme-dark .hero__lead{color:#eaebef}
+.theme-dark .facts{border-top-color:rgba(234,235,239,.35)}
+.theme-dark .facts>div{border-bottom-color:rgba(234,235,239,.35)}
+.theme-dark .facts dt{color:#6b6c71}
+.theme-dark .facts dd{color:#eaebef}
+.theme-dark .back{color:#eaebef}
+.theme-dark .hero__media .frame{border:1px solid rgba(234,235,239,.8)}
+.theme-dark .hero__media .frame .slot{background:#18191d}
+.theme-dark .cap{color:#eaebef}
+.lnk--off{color:#3a3b40;cursor:default}
+
+/* светлый бриф */
+.brief--light{background:var(--concrete);color:var(--graphite)}
+.brief--light .brief__h{color:#17181a}
+.brief--light .brief__intro p,.brief--light .brief__task p{color:#17181a;font-weight:500}
+.brief--light .brief__list li{border-left-color:rgba(37,39,36,.5)}
+.brief--light .brief__list .mono{color:#8a8b90}
+.brief--light .brief__list b{color:#111}
+.brief--light .brief__list em{color:#7a7b80}
+
+/* секции на тёмном */
+.theme-dark .sec{border-top-color:rgba(234,235,239,.45)}
+.theme-dark .sec__head h2{color:#eaebef}
+.theme-dark .sec__head p{color:#e4e5e8}
+.sec--g{margin-top:130px}
+.full{width:100vw;margin-left:calc(50% - 50vw)}
+.full .slot{background:#18191d}
+.full--strips{margin-top:84.5px}
+.sec--anim{margin-top:125px}
+.anim{margin-top:40px}
+.anim__v{display:block;width:100%;height:auto;aspect-ratio:1440/904;background:#18191d}
+.sec--brand{margin-top:100px}
+
+/* палитра: полосы уходят за левый край экрана */
+.bars{margin-top:52.5px}
+.bars li{position:relative;height:42px;margin-bottom:60px}
+.bars li:last-child{margin-bottom:0}
+.bars i{position:absolute;top:0;left:calc((100% - 100vw)/2);width:calc(792px + (100vw - 100%)/2);height:42px}
+.bars i.is-line{border:1px solid rgba(234,235,239,.6)}
+.bars span{position:absolute;left:816px;top:26px;font-size:12.5px;line-height:18px;color:#c9cbce}
+.full--board{margin-top:0}
+.sec--pack{margin-top:128px}
+.pack{margin-top:41.9px;display:grid;grid-template-columns:792fr 384fr;column-gap:24px;align-items:start}
+.sec--poly{margin-top:128px}
+.poly{margin-top:43.8px;display:grid;grid-template-columns:1fr 1fr;column-gap:24px;align-items:start;margin-bottom:-71px}
+.poly__l .slot{margin-top:-32px}
+.poly__icons{margin-top:27.5px}
+.sec--photo{margin-top:48.5px}
+.photo{margin-top:42.3px}
+.photo__r1{display:grid;grid-template-columns:493fr 588fr;column-gap:125.5px;margin-left:-6.5px;margin-right:0;align-items:start}
+.photo__wide{margin-top:47.7px}
+.photo__r3{margin-top:47.5px;display:grid;grid-template-columns:486fr 690fr;column-gap:24px;align-items:start}
+.theme-dark .next{margin-top:151.5px}
+.theme-dark .ftr{margin-top:120.5px}
+
+@media (max-width:900px){
+  .sec--g,.sec--anim,.sec--brand,.sec--pack,.sec--poly{margin-top:72px}
+  .full--strips{margin-top:40px}
+  .bars i{width:calc(100vw - 150px)}
+  .bars span{left:auto;right:0;top:-22px}
+  .bars li{margin-bottom:44px;margin-top:24px}
+  .pack,.poly{grid-template-columns:1fr;row-gap:20px;margin-bottom:0}
+  .poly__l .slot{margin-top:0}
+  .poly__icons{margin-top:20px}
+  .sec--photo{margin-top:72px}
+  .photo__r1{grid-template-columns:1fr;row-gap:20px;margin-left:0}
+  .photo__r3{grid-template-columns:1fr;row-gap:20px}
+  .photo__wide{margin-top:20px}.photo__r3{margin-top:20px}
+  .theme-dark .next{margin-top:80px}
+  .theme-dark .ftr{margin-top:80px}
+}
+
+/* подгонка под макет */
+.theme-dark .hero{padding-bottom:140px}
+.sec--anim{margin-top:124px}
+.sec--brand{margin-top:99px}
+.sec--poly{margin-top:127px}
+.sec--photo{margin-top:115.5px}
+.sec--photo{margin-top:119.5px}
+.theme-dark .next{margin-top:149.5px}
+/* в макете фото с конусами чёрно-белое */
+.slot--bw img{filter:grayscale(1)}
+
+/* Плашки ароматов: не растягиваются на широких экранах — максимум 1440 px (как в макете), по центру.
+   Края картинки того же цвета, что и фон (#18191d), поэтому по бокам шва нет. Уже 1440 — сжимается как раньше. */
+.full--strips .slot{width:min(100%,1440px);margin-left:auto;margin-right:auto}

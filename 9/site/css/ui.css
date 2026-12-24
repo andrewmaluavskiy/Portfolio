@@ -1,0 +1,40 @@
+/* ===== Единая система кнопок и ссылок. Грузится последним на всех страницах =====
+   светлая (контурная) кнопка -> при наведении чёрная (#252724)
+   тёмная кнопка              -> при наведении зелёная
+   текстовая ссылка           -> при наведении зелёная
+   Анимация короткая и плавная (.18s). Цвет зелёного — переменная --green. */
+:root{--green:#89947F;--black:#252724;--green-soft:#89947F}
+
+.hdr__btn,.hbtn,.btn,.card__cta,.next,.more__arrow,.lnk,.back,.hdr__nav a,.ftr__rows a{
+  transition:background-color .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease,opacity .18s ease}
+.hbtn--line,.btn--line{transition-property:background-color,color,border-color,box-shadow}
+
+/* тёмные -> зелёные */
+.hdr__btn:hover,.hdr__btn:focus-visible,
+.hbtn--dark:hover,.hbtn--dark:focus-visible,
+.card__link:hover .card__cta,.card__link:focus-visible .card__cta,
+.next:hover,.next:focus-visible,
+.more:hover .more__arrow,.more:focus-visible .more__arrow{background:var(--green)}
+
+/* светлые (контурные) -> чёрные */
+.hbtn--line:hover,.hbtn--line:focus-visible{background:var(--black);border-color:var(--black);color:var(--concrete)}
+.hbtn--line:hover,.hbtn--line:focus-visible{color:var(--concrete)}
+/* футер: белая -> зелёная, контурная -> светлая #EAEBEF */
+.btn--light:hover,.btn--light:focus-visible{background:var(--green);color:var(--graphite)}
+.btn--line:hover,.btn--line:focus-visible{background:var(--concrete);border-color:var(--concrete);color:var(--graphite)}
+
+/* текстовые ссылки */
+.lnk:hover,.lnk:focus-visible,.back:hover,.back:focus-visible,.hdr__name:hover{color:var(--green)}
+.ftr .lnk:hover,.ftr__rows a:hover{color:var(--green-soft)}
+.lnk--off:hover{color:inherit}
+
+.hdr__btn:focus-visible,.hbtn:focus-visible,.btn:focus-visible,.next:focus-visible,.card__link:focus-visible,.more:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+
+/* декоративные линии футера — на заднем плане */
+.ftr__grid::before{z-index:0}
+.ftr__grid>*{position:relative;z-index:1}
+
+/* пункты меню в шапке: линия-подчёркивание при наведении */
+.hdr__nav a:not(.hdr__btn){position:relative}
+.hdr__nav a:not(.hdr__btn)::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .2s ease}
+.hdr__nav a:not(.hdr__btn):hover::after,.hdr__nav a:not(.hdr__btn):focus-visible::after{transform:scaleX(1)}

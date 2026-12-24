@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ТЕЛО / ОРГАНИКА — Andrew Maluavskiy</title>
+<meta name="description" content="Дизайн выставки современного искусства, посвящённой человеческому телу и органике. Айдентика, графика и веб-дизайн.">
+<link rel="preload" href="fonts/inter-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/case.css">
+<link rel="stylesheet" href="css/ui.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr">
+  <a class="hdr__name" href="index.html">Andrew Maluavskiy</a>
+  <div class="hdr__status mono"><i class="dot"></i>Открыт к предложениям</div>
+  <nav class="hdr__nav">
+    <a href="index.html#works">Works</a>
+    <a href="index.html#about">About</a>
+    <a class="hdr__btn" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="wrap hero">
+  <div class="hero__text">
+    <a class="back" href="index.html#works"><span aria-hidden="true">←</span> Все проекты</a>
+    <h1 class="hero__title">ТЕЛО /<br> ОРГАНИКА</h1>
+    <p class="hero__kicker">Exhibition identity, graphic &amp; web design</p>
+    <p class="hero__lead">Дизайн выставки современного искусства,<br> посвящённой человеческому телу и органике.</p>
+    <dl class="facts mono">
+      <div><dt>Статус</dt><dd>Концептуальный проект</dd></div>
+      <div><dt>Выставка</dt><dd>12–27 декабря 2026, ЦКК «Контур»</dd></div>
+      <div><dt>В проекте</dt><dd>Афиши и анимация<br> Материалы для соцсетей<br> Сайт и мобильная версия</dd></div>
+    </dl>
+  </div>
+
+  <figure class="hero__media" data-motion>
+    <!-- ✓ ИСХОДНИК: video/hero-post.mp4 (1Анимация.mp4, 4:5). Постер — img/hero-animated-post.jpg (первый кадр) -->
+    <div class="frame frame--dark"><video src="video/hero-post.mp4" poster="img/hero-animated-post.jpg" width="1080" height="1350" autoplay muted loop playsinline preload="metadata" aria-label="Анимированный пост выставки: рука с мхом, надпись «ТЕЛО. Открытие 12.12»"></video></div>
+    <figcaption class="cap"><span>Анимированный пост</span><button class="lnk" type="button" data-toggle>Пауза</button></figcaption>
+  </figure>
+</section>
+
+<!-- ============ BRIEF (dark) ============ -->
+<section class="brief">
+  <div class="wrap brief__grid">
+    <div class="brief__intro">
+      <h2 class="brief__h">ТЕЛО / ОРГАНИКА</h2>
+      <p>Выставочный проект о теле, его<br> пластике и взаимодействии<br> с органическими формами.</p>
+    </div>
+    <div class="brief__task">
+      <h2 class="brief__h">Задача</h2>
+      <p>Разработать целостную визуальную айдентику выставки: от цветовой палитры<br> и графической системы до digital-материалов и адаптивного сайта.</p>
+    </div>
+    <ul class="brief__list">
+      <li><span class="mono">01</span><b>Айдентика</b><em>Палитра, графика</em></li>
+      <li><span class="mono">02</span><b>Коммуникация</b><em>Соцсети</em></li>
+      <li><span class="mono">03</span><b>Веб-дизайн</b><em>Desktop, mobile</em></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ ВИЗУАЛЬНАЯ СИСТЕМА ============ -->
+<section class="wrap sec sec--vs" id="visual-system">
+  <header class="sec__head">
+    <h2>Визуальная система</h2>
+    <p>Разработана визуальная айдентика выставки:<br> цветовая палитра и графическая система</p>
+  </header>
+
+  <!-- ✓ ИСХОДНИК: img/vs-board.jpg — вся доска целиком (мох, шрифты, палитра, 3 фото, подписи mask / noise) -->
+  <div class="vs vs--board">
+    <img src="img/vs-board.jpg" width="2600" height="1366" alt="Визуальная система: фактура мха, шрифты IBM Plex Sans и Mono, палитра, исходное фото, маска, шум и размытие фона">
+  </div>
+</section>
+
+<!-- ============ АФИШИ ============ -->
+<section class="wrap sec sec--posters" id="posters">
+  <header class="sec__head">
+    <h2>Афиши</h2>
+    <p>Созданы афиши с использованием общей<br> визуальной системы выставки.</p>
+  </header>
+
+  <div class="posters">
+    <figure class="posters__item">
+      <div class="frame"><img src="img/poster-info.jpg" width="1600" height="2263" alt="Информационная афиша выставки «ТЕЛО / ОРГАНИКА»"></div>
+      <figcaption class="cap"><span>Информационная афиша</span></figcaption>
+    </figure>
+    <figure class="posters__item" data-motion>
+      <!-- ✓ ИСХОДНИК: video/poster-animated.mp4 (2Анимация.mp4). Постер — img/poster-animated.jpg (первый кадр) -->
+      <div class="frame"><video src="video/poster-animated.mp4" poster="img/poster-animated.jpg" width="1256" height="1775" autoplay muted loop playsinline preload="metadata" aria-label="Анимированная афиша: «Живое не остаётся неизменным»"></video></div>
+      <figcaption class="cap"><span>Анимированная афиша</span><button class="lnk" type="button" data-toggle>Пауза</button></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ СОЦИАЛЬНЫЕ СЕТИ ============ -->
+<section class="wrap sec sec--social" id="social">
+  <header class="sec__head">
+    <h2>Социальные сети</h2>
+    <p>Разработаны шаблоны публикаций и графические<br> материалы для социальных сетей.</p>
+  </header>
+
+  <div class="social">
+    <figure class="social__item social__item--a">
+      <div class="frame"><img src="img/social-manifest.jpg" width="1620" height="2025" alt="Пост-манифест «Живое не остаётся неизменным»"></div>
+      <figcaption class="cap"><span>Пост-манифест</span></figcaption>
+    </figure>
+    <figure class="social__item social__item--b">
+      <div class="frame"><img src="img/social-post.jpg" width="1620" height="2025" alt="Пост под соцсети с датой и местом выставки"></div>
+      <figcaption class="cap"><span>Пост под соцсети</span></figcaption>
+    </figure>
+    <figure class="social__item social__item--c">
+      <div class="frame"><img src="img/social-story.jpg" width="1080" height="1920" alt="Сторис «Что удерживает живое в равновесии?»"></div>
+      <figcaption class="cap"><span>Сторис</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ ИНТЕРНЕТ-БАННЕР ============ -->
+<section class="wrap sec sec--banner" id="banner">
+  <header class="sec__head">
+    <h2>Интернет-баннер</h2>
+    <p>Создан презентационный слайд для цифрового<br> продвижения выставки.</p>
+  </header>
+
+  <figure class="banner">
+    <div class="frame"><img src="img/banner-slide.jpg" width="1920" height="1080" alt="Презентационный слайд выставки"></div>
+    <figcaption class="cap"><span>Слайд</span></figcaption>
+  </figure>
+</section>
+
+<!-- ============ САЙТ ВЫСТАВКИ ============ -->
+<section class="wrap sec sec--site" id="site">
+  <header class="sec__head">
+    <h2>Сайт выставки</h2>
+    <p>Разработан адаптивный сайт выставки<br> с десктопной и мобильной версиями.</p>
+  </header>
+
+  <div class="site">
+    <figure class="site__item site__item--d">
+      <!-- ✓ ИСХОДНИК: img/site-desktop-full.jpg (скриншот страницы целиком). Блок прокручивается колесом и ползунком; высоту окна меняйте в css/case.css (.scroll) -->
+      <div class="frame scroll scroll--d" tabindex="0" role="region" aria-label="Сайт выставки, десктопная версия — прокручиваемый скриншот"><img src="img/site-desktop-full.jpg" width="1700" height="6254" alt="Сайт выставки, десктопная версия"></div>
+      <figcaption class="cap"><span>Компьютер</span><a class="lnk" href="img/site-desktop-full.jpg" target="_blank" rel="noopener">Открыть полностью</a></figcaption>
+    </figure>
+    <figure class="site__item site__item--m">
+      <!-- ✓ ИСХОДНИК: img/site-mobile-full.jpg (скриншот мобильной версии целиком; ⚠ всего 480 px в ширину — лучше заменить на файл шире) -->
+      <div class="frame scroll scroll--m" tabindex="0" role="region" aria-label="Сайт выставки, мобильная версия — прокручиваемый скриншот"><img src="img/site-mobile-full.jpg" width="480" height="8000" alt="Сайт выставки, мобильная версия"></div>
+      <figcaption class="cap"><span>Телефон</span><a class="lnk" href="img/site-mobile-full.jpg" target="_blank" rel="noopener">Открыть полностью</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ NEXT ============ -->
+<div class="wrap">
+  <a class="next" href="orin.html">
+    <span>Следующий проект</span>
+    <span class="next__to">ORIN <i aria-hidden="true">→</i></span>
+  </a>
+</div>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ftr" id="contact">
+  <div class="wrap ftr__grid">
+    <div class="ftr__lead">
+      <h2 class="ftr__h">Let's work /<br> together</h2>
+      <div class="ftr__btns">
+        <a class="btn btn--light" href="https://t.me/Andrew_job_design" target="_blank" rel="noopener">Написать в Telegram</a>
+        <a class="btn btn--line" href="resume.pdf">Резюме (PDF)</a>
+      </div>
+    </div>
+    <div class="ftr__info">
+      <p class="ftr__text">Ищу позицию junior графического или digital<br> дизайнера в дизайн-команде, студии или<br> продуктовой компании.<br> Барнаул, офис, гибрид или удалённо.<br> Отвечаю в течение дня</p>
+      <ul class="ftr__rows">
+        <li><span class="mono">Email</span><a href="mailto:maluavskiyandrew@gmail.com">maluavskiyandrew@gmail.com</a></li>
+        <li><span class="mono">Telegram</span><a href="https://t.me/Andrew_job_design" target="_blank" rel="noopener">@Andrew_job_design</a></li>
+        <li><span class="mono">Behance</span><a href="https://www.behance.net/andrewmaluavs" target="_blank" rel="noopener">Andrew Maluavskiy</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ftr__rule"></div>
+
+  <div class="wrap ftr__type">
+    <div class="ftr__aa"><b>Aa</b><span class="mono">Inter / JetBrains Mono</span></div>
+    <ul class="ftr__sw">
+      <li><i style="background:#eaebef"></i><span class="mono">Concrete #EAEBEF</span></li>
+      <li><i style="background:#a9aaa5"></i><span class="mono">Stone #A9AAA5</span></li>
+      <li><i style="background:#89947f"></i><span class="mono">Moss #89947F</span></li>
+      <li><i class="is-line" style="background:#252724"></i><span class="mono">Graphite #252724</span></li>
+    </ul>
+  </div>
+
+  <div class="wrap ftr__bottom">
+    <p>© 2026 Andrew Maluavskiy<br> · Андрей Малявский</p>
+    <p>Учебные проекты: бренды,<br> организации и данные вымышлены</p>
+    <a class="lnk" href="#top" data-top>↑ Наверх</a>
+  </div>
+</footer>
+
+<script src="js/case.js"></script>
+</body>
+</html>

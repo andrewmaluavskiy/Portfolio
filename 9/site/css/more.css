@@ -1,0 +1,54 @@
+/* ===== MORE WORKS — страница кейсов-подборки. Грузится после case.css ===== */
+
+:root{
+  /* насыщенность изображений ODD FAUNA (класс .sat). 1 = без изменений */
+  --odd-sat:1.15;
+}
+
+/* ---- место под изображение: бокс держит пропорцию --ar, картинка заполняет его (cover) ---- */
+.slot{position:relative;display:block;aspect-ratio:var(--ar);background:#dcdde1;overflow:hidden}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.slot.sat img{filter:saturate(var(--odd-sat))}
+.slot.is-empty img{visibility:hidden}
+.slot.is-empty{background:repeating-linear-gradient(135deg,#e1e2e6 0 14px,#d8d9de 14px 28px);outline:1px dashed #9a9ba0;outline-offset:-1px}
+.slot.is-empty::after{content:attr(data-slot);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;font:11px/1.35 var(--mono);color:#5a5b60;overflow-wrap:anywhere}
+
+/* ---- коллаж: контейнер держит пропорцию --cw/--ch, элементы стоят в процентах ---- */
+.cx{position:relative;aspect-ratio:var(--cw)/var(--ch)}
+.cx__i{position:absolute;margin:0}
+
+/* ---- hero ---- */
+.hero--mw{padding-bottom:135.8px}
+.hero--mw .hero__media{margin-top:-.9px}
+.hero--mw .hero__title{font-weight:400;color:var(--graphite)}
+.hero--mw .hero__kicker{letter-spacing:.104em}
+.hero--mw .hero__lead{margin-top:21.2px;font-size:18.15px;line-height:27.6px;color:#1c1d1f}
+.hero--mw .facts{margin-top:47px}
+.hero--mw .hm-cap{position:absolute;margin:0;white-space:nowrap}
+
+/* ---- плашка «Другие работы» ---- */
+.brief--mw{padding:44.5px 0 32.5px}
+.brief--mw .brief__h{font-size:26.4px}
+.brief--mw p{margin-top:31.4px;font-size:18.15px;line-height:27.6px;color:#fefffd}
+.brief--mw .brief__list{margin-top:64.4px}
+.brief--mw .brief__list li{height:80px}
+
+/* ---- секции ---- */
+.sec--odd{margin-top:129.1px}
+.sec--odd .sec__head h2,.sec--luma .sec__head h2{padding-left:0}
+.sec--odd .cx{margin-top:40.1px}
+.sec--luma{margin-top:128.6px}
+.sec--luma .cx{margin-top:38.6px}
+.sec--luma+div .next{margin-top:150.6px}
+
+/* ---- адаптив: коллажи превращаются в сетку ---- */
+@media (max-width:900px){
+  .sec--odd,.sec--luma{margin-top:72px}
+  .sec--odd .cx,.sec--luma .cx{margin-top:32px;aspect-ratio:auto;display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+  .sec--odd .cx__i,.sec--luma .cx__i{position:static;width:auto!important}
+  .sec--odd .cx__i:nth-child(2),.sec--luma .cx__i:nth-child(1){grid-column:1/-1}
+  .sec--odd .cx__i:nth-child(3),.sec--luma .cx__i:nth-child(11){grid-column:1/-1}
+}
+@media (max-width:600px){
+  .hero--mw{padding-bottom:72px}
+}

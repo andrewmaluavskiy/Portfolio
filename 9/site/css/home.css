@@ -1,0 +1,138 @@
+/* ============================================================
+   Главная страница — поверх case.css (шапка, футер, шрифты, токены)
+   Макет 1440 px, контейнер 1200 px
+   ============================================================ */
+
+.ftr{margin-top:0}
+
+/* ---------- Hero ---------- */
+.hh{position:relative;height:639px;border-bottom:1px solid #d0d1d5}
+.hh__wrap{position:relative;height:100%;padding-top:111.9px}
+.hh__v{position:absolute;z-index:0;top:0;bottom:0;width:1px;background:#d0d1d5;pointer-events:none}
+/* весь контент hero лежит над декоративными линиями */
+.hh__wrap>*:not(.hh__v):not(.hh__facts){position:relative;z-index:1}
+.hh__facts{z-index:1}
+.hh__v--1{left:0}.hh__v--2{left:33.3333%}.hh__v--3{left:66.6667%}.hh__v--4{left:calc(100% - 1px)}
+.hh__plus{position:absolute;bottom:-8px;width:15px;height:15px;margin-left:-7.5px;
+  background:linear-gradient(#252724,#252724) center/1px 100% no-repeat,linear-gradient(#252724,#252724) center/100% 1px no-repeat}
+.hh__plus--1{left:calc((100% - var(--w))/2 + 400px)}
+.hh__plus--2{left:calc((100% - var(--w))/2 + 800px)}
+
+.hh__eyebrow{font-size:13px;line-height:18px;letter-spacing:.05em;text-transform:uppercase;color:#4d4e50}
+.hh__title{margin-top:21px;font-weight:500;font-size:121px;line-height:122px;letter-spacing:-.0365em;color:var(--graphite);white-space:nowrap}
+.hh__role{margin-top:21.9px;font-size:30.7px;line-height:40px;letter-spacing:-.01em;color:#121411}
+.hh__role i{font-style:normal;color:#7f877a}
+.hh__tag{margin-top:16.7px;font-size:17px;line-height:24px;letter-spacing:.022em;color:#4d4e50}
+.hh__lead{margin-top:33px;font-size:24px;line-height:36px;color:#0f1110}
+.hh__lead b{font-weight:500}
+.hh__btns{display:flex;gap:36px;margin-top:39px}
+.hbtn{height:54px;padding:0 18px;display:flex;align-items:center;font-size:17px;white-space:nowrap}
+.hbtn--dark{background:var(--graphite);color:var(--concrete)}
+.hbtn--line{border:1px solid var(--graphite);color:var(--graphite);padding:0 16.5px}
+
+.hh__facts{position:absolute;left:800px;top:294.5px;width:calc(100% - 800px + (100vw - 100%)/2);border-top:1px solid #252628;padding:7.5px 0 0 15.7px}
+.hh__facts>div{display:flex;align-items:center;height:32.2px}
+.hh__facts dt{width:103.3px;font-size:12.5px;letter-spacing:.03em;text-transform:uppercase;color:#545559}
+.hh__facts dd{font-size:14px;color:#171918;white-space:nowrap}
+
+/* ---------- Selected Works ---------- */
+.works{margin-top:119px}
+.works__head{display:flex;justify-content:space-between;align-items:center}
+.works__head h2{font-weight:400;font-size:50px;line-height:60px;letter-spacing:-.02em;color:var(--ink)}
+.works__head .mono{font-size:13px;color:#4d4e50;position:relative;top:7px}
+
+.cards{margin-top:61px;display:grid;grid-template-columns:repeat(3,1fr);column-gap:24px}
+.card{border:1px solid var(--graphite);display:flex;height:768px}
+.card__link{display:flex;flex-direction:column;width:100%}
+.card__img{position:relative;aspect-ratio:4/5;overflow:hidden;background:#17181b}
+.card__img img{width:100%;height:100%;object-fit:cover}
+.tagbox{position:absolute;left:15px;top:15px;height:49px;padding:0 11px;display:flex;align-items:center;background:var(--concrete);border:1px solid var(--graphite);font-size:15px;text-transform:uppercase;color:#111}
+.card__body{flex:1;display:flex;flex-direction:column;padding:27.3px 12px 0 13.4px}
+.card__body h3{margin:0;font-weight:400;font-size:26.7px;line-height:34px;letter-spacing:-.01em;color:#141613;text-transform:uppercase}
+.card__kind{margin-top:7.6px;font-size:13px;line-height:20px;text-transform:uppercase;color:#4a4b4f}
+.card__desc{margin-top:13.3px;font-size:18px;line-height:28px;font-weight:500;color:#000}
+.card__tags{margin-top:auto;margin-bottom:21.6px;font-size:13px;line-height:20px;text-transform:uppercase;color:#4a4b4f}
+.card__cta{height:47.5px;margin:0 -1px -1px;display:flex;align-items:center;justify-content:center;background:var(--graphite);color:var(--concrete);font-size:15.6px}
+.card__cta i{font-style:normal;margin-left:4px}
+
+.more{margin-top:48.4px;display:grid;grid-template-columns:384px 1fr 200px;border:1px solid var(--graphite);background:var(--graphite);height:199.5px;overflow:hidden}
+.more__text{padding:24px 12px 0 13px;background:#EAEBEF}
+.more__text h3{margin:0;font-weight:400;font-size:27.6px;line-height:36px;color:var(--ink)}
+.more__text p{margin-top:21.9px;font-size:18.27px;line-height:28px;color:#1c1d1f}
+.more__text .mono{display:block;margin-top:16.1px;font-size:13px;color:#4a4b4f}
+.more__gal{position:relative;overflow:hidden}
+.mg{position:absolute;display:block;max-width:none;object-fit:cover;transition:transform .5s ease}
+.mg--1{left:38px;top:0;width:130px;height:100%;object-position:50% 25%}
+.mg--2{left:200px;top:0;width:179px;height:170.5px;object-position:50% 55%}
+.mg--3{left:415px;top:25px;width:180px;height:225px}
+.more:hover .mg{transform:scale(1.04)}
+.more__arrow{display:flex;align-items:center;justify-content:center}
+
+/* ---------- About ---------- */
+.about{margin-top:261px;padding-bottom:180.6px;display:grid;grid-template-columns:305.7px 1fr}
+.about__side h2{font-weight:400;font-size:52px;line-height:60px;letter-spacing:-.02em;color:var(--ink)}
+.about__photo{margin-top:20.5px;width:191.5px;height:239px;object-fit:cover;border:1px solid var(--graphite)}
+.about__lead{margin-top:2.7px;font-size:24px;line-height:36px;font-weight:500;color:#0a0b0a}
+.about__text{margin:22px 0 0 102.3px}
+.about__text p{font-size:18px;line-height:28.3px;color:#000}
+.about__text p+p{margin-top:15.5px}
+.about__rows{margin:10px 0 0 102.3px}
+.about__rows>li{display:block}
+.acc__head{position:relative;display:flex;align-items:center;width:100%;height:49.4px;text-align:left;cursor:pointer}
+.acc__head .mono{width:168px;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:#505153;flex:none}
+.acc__head em{font-style:normal;font-size:14px;color:#4a4b4d;padding-right:40px}
+.acc__head:hover em,.acc__head:hover .mono{color:var(--green)}
+.acc__head .plus{background-size:1px 100%,100% 1px;transition:background-size .22s ease}
+.acc.is-open .plus{background-size:1px 0,100% 1px}
+.acc__panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .32s cubic-bezier(.2,.7,.2,1)}
+.acc.is-open .acc__panel{grid-template-rows:1fr}
+.acc__in{overflow:hidden;min-height:0}
+.acc__in dl{border-bottom:20px solid transparent}
+.acc__row{display:flex;align-items:center;min-height:41.6px;padding:6px 0;border-top:1px solid #d0d1d5;font-size:14.5px;line-height:21px;color:#1b1c1a}
+.acc__row dt{width:168px;flex:none;font-weight:500}
+.acc__row dd{font-weight:500}
+.plus{position:absolute;right:0;top:50%;width:25px;height:25px;margin-top:-12.5px;
+  background:linear-gradient(#1f2120,#1f2120) center/1px 100% no-repeat,linear-gradient(#1f2120,#1f2120) center/100% 1px no-repeat}
+
+/* ---------- Адаптив ---------- */
+@media (max-width:1100px){
+  .hh{height:auto;padding-bottom:64px}
+  .hh__wrap{padding-top:64px}
+  .hh__v,.hh__plus{display:none}
+  .hh__title{font-size:min(14vw,96px);line-height:1.05;white-space:normal}
+  .hh__role{font-size:26px}
+  .hh__lead{font-size:22px;line-height:32px}
+  .hh__lead br,.card__desc br,.more__text p br,.about__lead br,.about__text br{display:none}
+  .hh__facts{position:static;width:auto;margin-top:40px;padding-left:0}
+  .hh__facts>div{height:auto;padding:6px 0;flex-wrap:wrap}
+  .hh__facts dd{white-space:normal}
+  .works{margin-top:80px}
+  .cards{grid-template-columns:1fr;row-gap:24px}
+  .more{grid-template-columns:1fr 100px}
+  .more__gal{display:none}
+  .about{grid-template-columns:1fr;margin-top:96px;padding-bottom:96px}
+  .about__text,.about__rows{margin-left:0}
+  .about__side{margin-bottom:24px}
+  .plus{right:0}
+}
+@media (max-width:600px){
+  .works__head h2,.about__side h2{font-size:36px;line-height:42px}
+  .hbtn{padding:0 16px;font-size:15px}
+  .hh__btns{gap:12px;flex-wrap:wrap}
+  .acc__head{height:auto;padding:12px 40px 12px 0;flex-wrap:wrap}
+  .acc__head .mono{width:100%}
+  .acc__head em{padding-right:0}
+  .acc__row{flex-wrap:wrap}
+  .acc__row dt{width:100%}
+}
+
+.hbtn span{margin-left:7px}
+
+.card__img img{--z:1;transform:scale(var(--z));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card__img img.zoom{--z:1.08;transform-origin:50% 10%}
+.card__link:hover .card__img img,.card__link:focus-visible .card__img img{transform:scale(calc(var(--z)*1.05))}
+
+.ftr__sw{margin-top:.9px}
+
+/* отступ под липкой шапкой при переходе по якорям */
+.about,.works{scroll-margin-top:24px}

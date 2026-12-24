@@ -1,0 +1,103 @@
+/* ===== VECTRA — кейс. Грузится после case.css ===== */
+
+/* ---- место под изображение: бокс держит пропорцию --ar, картинка заполняет его (cover) ---- */
+.slot{position:relative;display:block;aspect-ratio:var(--ar);background:#dcdde1;overflow:hidden}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.slot.is-empty img{visibility:hidden}
+.slot.is-empty{background:repeating-linear-gradient(135deg,#e1e2e6 0 14px,#d8d9de 14px 28px);outline:1px dashed #9a9ba0;outline-offset:-1px}
+.slot.is-empty::after{content:attr(data-slot);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;font:11px/1.35 var(--mono);color:#5a5b60;overflow-wrap:anywhere}
+
+.keep-case{text-transform:none!important;letter-spacing:.02em!important}
+.hero__media .slot{margin:0}
+
+/* ---- секции ---- */
+.sec--brand{margin-top:128px}
+.sec--brand .sec__head h2{padding-left:0}
+.sec--carousel{margin-top:124px}
+.sec--line{margin-top:143.5px}
+.sec--char{margin-top:129.5px}
+.sec--social{margin-top:99px}
+figure{margin:0}
+
+/* образ бренда */
+.palette{margin-top:102px;display:grid;grid-template-columns:repeat(3,1fr);column-gap:24px;align-items:start}
+.pal{display:grid;grid-template-columns:1fr 47.4%;align-content:start}
+.pal:nth-child(2){margin-top:26.5px}
+.pal:nth-child(3){margin-top:53.5px}
+.pal__sw{grid-column:1/-1;height:122px}
+.pal__sw.is-line{border:1px solid #9a9a98}
+.pal__lab{margin-top:16px;font-size:14px;line-height:20px;color:#1b1c1e}
+.pal__tex{margin-top:12px;grid-column:2;grid-row:2 / span 2}
+.pal__lab{grid-column:1;grid-row:2}
+
+/* карусель */
+.gal--carousel{margin-top:40px}
+
+/* линейка продуктов */
+.line{margin-top:36.5px;display:grid;grid-template-columns:388fr 388fr 182fr;column-gap:121px;align-items:start}
+.line__c{display:flex;flex-direction:column}
+.line__c .stack,.char__c .stack{display:flex;flex-direction:column}
+.cap--c{display:block;margin-top:11.5px}
+.env{margin-top:42px;display:grid;grid-template-columns:591fr 592fr;column-gap:17px;align-items:start}
+.env__l{display:flex;flex-direction:column}
+.env__row{display:grid;grid-template-columns:1fr 1fr;column-gap:19px;margin-bottom:18px}
+.env__l>.slot{width:99.5%}
+.env__row2{display:grid;grid-template-columns:1fr 1fr;column-gap:26px;margin-top:40px}
+.env__l .cap{margin-top:11.5px;display:block}
+
+/* персонаж */
+.char{margin-top:41px;display:grid;grid-template-columns:488fr 488fr 182fr;column-gap:21px;align-items:start}
+.char__c{display:flex;flex-direction:column;justify-content:flex-end}
+.strip{margin-top:62px;display:grid;grid-template-columns:80fr 998fr 80fr;column-gap:21px;align-items:start}
+.strip__bar{display:block;aspect-ratio:80/557}
+.strip__bar--petrol{margin-top:-7px}
+.ads{margin-top:18.5px;display:grid;grid-template-columns:692fr 488fr;column-gap:20px;align-items:start}
+.ads__l{display:grid;grid-template-columns:284fr 387fr;column-gap:21px;row-gap:17px;align-items:start}
+.ads__wide{grid-column:1/-1}
+.ads__l .cap{grid-column:1/-1;margin-top:-5.5px;display:block}
+.ads__r{display:flex;flex-direction:column;row-gap:17.5px}
+
+/* соцсети */
+.soc{margin-top:43px;display:grid;grid-template-columns:591fr 590fr;column-gap:19px;align-items:start}
+.soc__poster{width:82.7%;margin-left:auto}
+.soc__gap{margin-top:48px}
+.soc .cap{display:block}
+
+/* ---- адаптив ---- */
+@media (max-width:900px){
+  .sec--brand,.sec--carousel,.sec--line,.sec--char,.sec--social{margin-top:72px}
+  .palette{grid-template-columns:1fr;row-gap:28px;margin-top:40px}
+  .pal:nth-child(n){margin-top:0}
+  .line,.env,.soc{grid-template-columns:1fr;row-gap:28px;margin-top:32px}
+  .line{grid-template-columns:1fr 1fr;column-gap:16px}
+  .line__c{grid-column:1/-1}
+  .line__c .stack{flex-direction:row;gap:12px!important;aspect-ratio:auto!important}
+  .line__c .stack .slot{width:50%}
+  .char{grid-template-columns:1fr 1fr;column-gap:14px;row-gap:20px;margin-top:32px}
+  .char__c{grid-column:1/-1}
+  .char__c .stack{flex-direction:row;gap:12px!important;aspect-ratio:auto!important}
+  .char__c .stack .slot{width:50%}
+  .strip{column-gap:10px}
+  .ads{grid-template-columns:1fr;row-gap:17px}
+  .soc__poster{width:70%}
+  .soc__gap{margin-top:28px}
+  .env__row,.env__row2{column-gap:12px}
+}
+@media (max-width:600px){
+  .line{grid-template-columns:1fr}
+  .char{grid-template-columns:1fr}
+  .ads__l{grid-template-columns:1fr 1fr;column-gap:12px}
+  .soc__poster{width:100%}
+}
+
+/* подгонка под макет */
+.brief{padding-bottom:40px}
+.sec--char{margin-top:131px}
+.sec--social{margin-top:105px}
+.sec--social+div .next{margin-top:120.5px}
+.pal:nth-child(3) .pal__tex{margin-top:15px}
+.ads{margin-top:21px}
+.ads__l{row-gap:18px}
+.ads__l .cap{margin-top:-6.5px}
+.ads__r{row-gap:18px}
+.sec--social{margin-top:100px}
